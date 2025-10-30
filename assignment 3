@@ -1,0 +1,9 @@
+print("Chatbot: Hi! I'm here to chat. Type 'stop' to end the conversation.")
+
+while True:
+    user_message = input("You: ")
+    if user_message.lower() == "stop":
+        print("Chatbot: Bye 👋")
+        break
+
+    print("Chatbot: That's interesting! Tell me more.")

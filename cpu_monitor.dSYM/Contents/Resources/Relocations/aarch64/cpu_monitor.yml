@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/tiyagupta/Desktop/tiya/cpu_monitor'
+relocations:     []
+...
